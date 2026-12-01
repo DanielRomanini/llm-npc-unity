@@ -21,3 +21,9 @@ I built it to get hands-on experience with Unity: scenes, GameObjects, UI, C# sc
 ## Built with
 
 Unity 6 (URP), C#, TextMeshPro, Anthropic Claude API (claude-haiku-4-5).
+
+**Demo video:** https://youtu.be/QRkFy8tOePo
+
+## Latency
+
+Each request logs build, request, parse and display times. Across 10 test messages, requests took 0.55–1.05 s (about 0.8 s on average), and the app's own work added under 30 ms. Lowering max tokens and history length made no measurable difference, because replies were already short. The next step is streaming the reply so Ada starts talking sooner.
